@@ -1,28 +1,28 @@
 # Credits & Attribution
 
-## Port ini
-- CrystalDev & Yuza — Mod Porter (port Android Late Night City Tales)
+## This port
+- CrystalDev & Yuza — Mod Porter (Late Night City Tales Android port)
 - MaysLastPlay — Psych Engine Porter
 
-## Mod asli
-- Late Night City Tales oleh FrazeRIP
+## Original mod
+- Late Night City Tales by FrazeRIP
   (https://github.com/FrazeRIP/FNF-LateNightCityTales, Apache-2.0)
-- Assets English dari paket "LNCT V1.0 EN", ukuran asli tanpa downscale
+- English assets from the "LNCT V1.0 EN" package, original size, no downscaling
 
 ## Engine
-- Psych Engine 0.5.2h oleh Shadow Mario dan kontributor
+- Psych Engine 0.5.2h by Shadow Mario and contributors
   (https://github.com/ShadowMario/FNF-PsychEngine, Apache-2.0)
-- Base mobile: FNF-Psych-Engine-0.5.2h-Modified oleh MaysLastPlay
+- Mobile base: FNF-Psych-Engine-0.5.2h-Modified by MaysLastPlay
   (https://github.com/MaysLastPlays-Ports/FNF-Psych-Engine-0.5.2h-Modified, Apache-2.0)
-- Friday Night Funkin' oleh ninjamuffin99, PhantomArcade, evilsk8r, Kawai Sprite
+- Friday Night Funkin' by ninjamuffin99, PhantomArcade, evilsk8r, Kawai Sprite
 
-## Library
+## Libraries
 - Haxe, Lime, OpenFL, HaxeFlixel (flixel / flixel-addons / flixel-ui),
   hxcpp, hscript, linc_luajit (MIT), extension-androidtools (MIT)
-- Font: VCR OSD Mono, Creepster, Pixel Arial — milik pembuatnya masing-masing
+- Fonts: VCR OSD Mono, Creepster, Pixel Arial — belong to their respective creators
 
-## Catatan lisensi assets
-Kode (source Haxe/Java) berlisensi Apache-2.0 mengikuti repo mod dan engine.
-Assets mod (sprite, musik, chart, dialogue, video cutscene) adalah karya
-pembuat mod asli; disertakan di sini agar port bisa dibangun dan dimainkan,
-bukan untuk diklaim ulang. Jika kamu mem-fork, pertahankan atribusi ini.
+## Asset license note
+The code (Haxe/Java source) is Apache-2.0, following the mod and engine repos.
+Mod assets (sprites, music, charts, dialogue, cutscene videos) are the work of
+the original mod creators; they are included here so the port can be built and
+played, not to be reclaimed. If you fork this, keep this attribution.

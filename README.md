@@ -1,34 +1,34 @@
 # Late Night City Tales — Android Port
 
-Port Android (ARM64) dari mod Friday Night Funkin' **Late Night City Tales**
-oleh FrazeRIP, dibangun di atas Psych Engine 0.5.2h Modified (mobile) oleh
-MaysLastPlay. Versi rilis publik pertama: **1.0.0** (versionCode 10000).
+An Android (ARM64) port of the Friday Night Funkin' mod **Late Night City Tales**
+by FrazeRIP, built on Psych Engine 0.5.2h Modified (mobile) by MaysLastPlay.
+First public release: **1.0.0** (versionCode 10000).
 
 - Package: `com.frazerip.latenightcitytales`
-- Android 11+ (minSdk 21, targetSdk 33), ARM64 (`arm64-v8a`) saja
-- Penyimpanan internal aplikasi saja — tidak butuh izin storage eksternal
-- Render internal 1280×720 (16:9 letterbox), assets English ukuran asli
-- Kontrol sentuh: hitbox dan virtual D-Pad (bisa dikustomisasi), back = Esc
+- Android 11+ tested (minSdk 21, targetSdk 33), ARM64 (`arm64-v8a`) only
+- App-internal storage only — no external storage permission needed
+- 1280x720 internal rendering (16:9 letterbox), English assets at original size
+- Touch controls: hitbox and virtual D-Pad (customizable), back button = Esc
 - Chapter 1 + hidden week (Lonely Sapphire) + tutorial remix
-- Opsi terpisah: Disable Note Glow / Disable Shaders / Disable Particles
+- Separate options: Disable Note Glow / Disable Shaders / Disable Particles
 
 ## Credits
 
-- **CrystalDev & Yuza** — Mod Porter (port Android ini)
-- **MaysLastPlay** — Psych Engine Porter (base mobile 0.5.2h Modified)
-- **FrazeRIP** — mod Late Night City Tales asli
+- **CrystalDev & Yuza** — Mod Porter (this Android port)
+- **MaysLastPlay** — Psych Engine Porter (mobile 0.5.2h Modified base)
+- **FrazeRIP** — original Late Night City Tales mod
 - **Shadow Mario / Psych Engine team** — Psych Engine
 - **Friday Night Funkin'** — ninjamuffin99, PhantomArcade, evilsk8r, Kawai Sprite
 
-Lihat `CREDITS.md` untuk atribusi lengkap dan `LICENSE` untuk lisensi kode.
+See `CREDITS.md` for full attribution and `LICENSE` for the code license.
 
-## Build dari source
+## Building from source
 
-Toolchain yang dipakai untuk rilis 1.0.0:
+Toolchain used for the 1.0.0 release:
 
-- Haxe **4.2.5** (4.3.x gagal di macro Flixel versi ini)
+- Haxe **4.2.5** (4.3.x fails on this Flixel version's macros)
 - JDK 17, Android SDK platform 33 / build-tools 33.0.2, NDK 25.1.8937393
-- Gradle 7.5.1 / Android Gradle Plugin 7.3.1 (diatur di `Project.xml`)
+- Gradle 7.5.1 / Android Gradle Plugin 7.3.1 (set in `Project.xml`)
 - Haxelib: lime 8.0.2, openfl 9.2.2, flixel 5.5.0, flixel-addons 3.0.2,
   flixel-ui 2.6.1, hxcpp 4.2.1, hscript 2.5.0, format 3.5.0, actuate 1.9.0,
   tjson 1.4.0, hxp 1.2.0
@@ -41,20 +41,20 @@ Build:
 haxelib run lime build android --template=templates
 ```
 
-Flag `--template=templates` wajib: template Android kustom (MainActivity +
-manifest) di folder `templates/` tidak terbaca dari `Project.xml` di Lime 8.0.2.
+The `--template=templates` flag is required: the custom Android template
+(MainActivity + manifest) in `templates/` is not picked up from `Project.xml`
+on Lime 8.0.2.
 
-Catatan:
+Notes:
 
-- Chapter 1 dikemas sebagai `assets/lnct/lnct_mods.zip` dan diekstrak sekali
-  saat pertama jalan ke penyimpanan internal aplikasi.
-- APK rilis ditandatangani dengan keystore lokal porter; build sendiri akan
-  memakai signing config kamu sendiri (tidak disertakan di source ini).
-- `README-PSYCH-ENGINE.md` adalah README Psych Engine asli.
+- Chapter 1 is packaged as `assets/lnct/lnct_mods.zip` and extracted once on
+  first launch into the app's internal storage.
+- The release APK is signed with the porter's local keystore; your own build
+  will use your own signing config (not included in this source).
+- `README-PSYCH-ENGINE.md` is the original Psych Engine README.
 
-## Lisensi
+## License
 
-Kode port ini mengikuti lisensi proyek asalnya, Apache License 2.0
-(lihat `LICENSE`). Assets mod (gambar, musik, chart, video) adalah milik
-pembuat mod aslinya dan disertakan untuk keperluan port ini; lihat
-`CREDITS.md`.
+This port's code follows the original projects' license, Apache License 2.0
+(see `LICENSE`). Mod assets (art, music, charts, videos) belong to the
+original mod creators and are included for this port; see `CREDITS.md`.
