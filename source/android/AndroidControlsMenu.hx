@@ -28,6 +28,7 @@ class AndroidControlsMenu extends MusicBeatState
 	var buttonistouched:Bool = false;
 	var bindbutton:FlxButton;
 	var config:Config;
+	var exiting:Bool = false;
 
 	override public function create():Void
 	{
@@ -95,13 +96,20 @@ class AndroidControlsMenu extends MusicBeatState
 		rightPozition.borderSize = 2.4;
 		add(rightPozition);
 
-		var tipText:FlxText = new FlxText(10, FlxG.height - 24, 0, 'Press BACK to Go Back to Options Menu', 16);
+		var tipText:FlxText = new FlxText(10, FlxG.height - 24, 0, 'Press BACK / B to Go Back to Options Menu', 16);
 		tipText.setFormat(Paths.font("vcr.ttf"), 16, FlxColor.WHITE, LEFT, FlxTextBorderStyle.OUTLINE, FlxColor.BLACK);
 		tipText.borderSize = 2;
 		tipText.scrollFactor.set();
 		add(tipText);
 
 		changeSelection();
+
+		// LNCT v1.0.1: tombol B virtual untuk keluar (preview vpad di
+		// atas mode NONE, tidak punya tombol aksi). B terikat ke
+		// controls.BACK lewat setVirtualPadUI.
+		#if android
+		addVirtualPad(NONE, B);
+		#end
 	}
 
 	override function update(elapsed:Float)
@@ -124,13 +132,17 @@ class AndroidControlsMenu extends MusicBeatState
 			trackbutton(touch);
 		}
 		
-		#if android
-		if (FlxG.android.justReleased.BACK)
+		// LNCT v1.0.1: dulu hanya FlxG.android.justReleased.BACK, tapi
+		// tombol back HP dicegat MainActivity dan dikirim sebagai
+		// ESCAPE (back = Esc), jadi event BACK Android tidak pernah
+		// sampai dan layar ini macet. controls.BACK mencakup ESCAPE
+		// (back HP), tombol B virtual, dan FlxG.android BACK.
+		if (!exiting && (controls.BACK || FlxG.keys.justPressed.ESCAPE))
 		{
+			exiting = true;
 			save();
 			MusicBeatState.switchState(new options.OptionsState());
 		}
-		#end
 	}
 
 	function changeSelection(change:Int = 0)

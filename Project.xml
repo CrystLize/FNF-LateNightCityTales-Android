@@ -2,11 +2,11 @@
 <project>
 	<!-- _________________________ Application Settings _________________________ -->
 
-	<app title="Late Night City Tales" file="LateNightCityTales" packageName="com.frazerip.latenightcitytales" package="com.frazerip.latenightcitytales" main="Main" version="1.0.0" company="FrazeRIP" />
+	<app title="Late Night City Tales" file="LateNightCityTales" packageName="com.frazerip.latenightcitytales" package="com.frazerip.latenightcitytales" main="Main" version="1.0.1" company="FrazeRIP" />
 
 	<!--Switch Export with Unique ApplicationID and Icon-->
 	<set name="APP_ID" value="0x0100f6c013bbc000" />
-	<meta build-number="10000" />
+	<meta build-number="10001" />
 
 	<!-- NOTE TO SELF: DISABLE THIS IF ISSUES ARE FOUND -->
 	<haxedef name="LINC_LUA_RELATIVE_DYNAMIC_LIB"/> <!-- stable luas PUT AFTER FIRST LINE WITH APP NAME AND ETC -->
